@@ -5,7 +5,7 @@
     {
         private string password = "secret";
         internal int copiesInStock = 5;
-        public string Title;
+        public string? Title;
         public Genre Genre {  get; set; }
     }
     internal class Program
@@ -22,9 +22,15 @@
             #region Q2
             //Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile?
             // Why ?
-            // Answer: Yes, it compiles and prints 5 because 'internal' allows access anywhere in the same project
+            //// Answer: Yes, it compiles and prints 5 because 'internal' allows access anywhere in the same project
+            //Book book = new Book();
+            //Console.WriteLine(book.copiesInStock);
+            #endregion
+            #region Q3
+            //Add a public string Title; field to Book. Set it and print it from Main
             Book book = new Book();
-            Console.WriteLine(book.copiesInStock);
+            book.Title = "clean code";
+            Console.WriteLine($"Title is:{book.Title}");
             #endregion
         }
     }
