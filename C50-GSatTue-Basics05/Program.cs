@@ -1,4 +1,6 @@
-﻿namespace C50_GSatTue_Basics05
+﻿using System.Drawing;
+
+namespace C50_GSatTue_Basics05
 {
     enum Genre { Fiction,NonFiction,Science}
     class Book
@@ -28,9 +30,16 @@
             #endregion
             #region Q3
             //Add a public string Title; field to Book. Set it and print it from Main
+            //Book book = new Book();
+            //book.Title = "clean code";
+            //Console.WriteLine($"Title is:{book.Title}");
+            #endregion
+            #region Q4
+            //Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
+            //assign it Genre.Science, and print it.
             Book book = new Book();
-            book.Title = "clean code";
-            Console.WriteLine($"Title is:{book.Title}");
+            book.Genre = Genre.Science;
+            Console.WriteLine($"Q4: Genre = {book.Genre}");
             #endregion
         }
     }
