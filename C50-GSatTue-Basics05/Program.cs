@@ -16,9 +16,16 @@
             //Add a private string password = "secret"; field to a Book class. Try to print it from Main
             // (outside the class). What happens, and why?
             // Answer: Compilation error because 'password' is private and only accessible inside Book
-            Book book = new Book();
-            Console.WriteLine(book.password);//error!!!!
+            //Book book = new Book();
+            //Console.WriteLine(book.password);//error!!!!
             #endregion
+            #region Q2
+            //Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile?
+            // Why ?
+            // Answer: Yes, it compiles and prints 5 because 'internal' allows access anywhere in the same project
+            Book book = new Book();
+            Console.WriteLine(book.copiesInStock);
+            #endregion
+        }
     }
-}
 }
